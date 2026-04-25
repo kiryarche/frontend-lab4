@@ -1,0 +1,9 @@
+.generate-colors(@n) when (@n > 0) {
+  .generate-colors(@n - 1);
+
+  .number-@{n} {
+    color: rgb(@n, 256 - @n, 0);
+  }
+}
+
+.generate-colors(100);
